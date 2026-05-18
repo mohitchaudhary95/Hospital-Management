@@ -33,8 +33,7 @@ namespace Hms.MVC
                 });
 
             // ── HttpClient for API calls ─────────────────────────────────────
-            var apiBaseUrl = builder.Configuration["ApiSettings:BaseUrl"]
-                             ?? "https://localhost:7001/api/";
+            var apiBaseUrl = "http://localhost:5047/api/" ?? builder.Configuration["ApiSettings:BaseUrl"];
 
             builder.Services.AddHttpClient("HmsApi", client =>
             {
